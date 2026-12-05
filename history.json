@@ -745,5 +745,13 @@
   "year": 1901,
   "style": "classic",
   "country": "USA"
+ },
+ {
+  "ts": "2026-12-05T04:36+00:00",
+  "topic": "Schwinn Bicycle Company",
+  "source": "Schwinn Bicycle Company",
+  "year": 1941,
+  "style": "ice",
+  "country": "United States"
  }
 ]
