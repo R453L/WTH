@@ -769,5 +769,13 @@
   "year": "1903",
   "style": "coral",
   "country": "USA"
+ },
+ {
+  "ts": "2026-12-08T04:39+00:00",
+  "topic": "Mazda Cosmo",
+  "source": "Mazda Cosmo",
+  "year": "1967",
+  "style": "pink",
+  "country": "Japan"
  }
 ]
