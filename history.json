@@ -801,5 +801,13 @@
   "year": 1899,
   "style": "gold",
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-12T04:40+00:00",
+  "topic": "Targa Florio",
+  "source": "Targa Florio",
+  "year": 1906,
+  "style": "sun",
+  "country": "Italy"
  }
 ]
