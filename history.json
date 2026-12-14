@@ -817,5 +817,13 @@
   "year": 1905,
   "style": "ice",
   "country": "USA"
+ },
+ {
+  "ts": "2026-12-14T04:42+00:00",
+  "topic": "Volkswagen Beetle",
+  "source": "Volkswagen Beetle",
+  "year": 1938,
+  "style": "ember",
+  "country": "Germany"
  }
 ]
