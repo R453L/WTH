@@ -849,5 +849,13 @@
   "year": 1962,
   "style": "sun",
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-18T04:36+00:00",
+  "topic": "Hindustan Ambassador",
+  "source": "Hindustan Ambassador",
+  "year": 1957,
+  "style": "classic",
+  "country": "India"
  }
 ]
