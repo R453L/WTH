@@ -857,5 +857,13 @@
   "year": 1957,
   "style": "classic",
   "country": "India"
+ },
+ {
+  "ts": "2026-12-19T04:36+00:00",
+  "topic": "Auburn Automobile Company",
+  "source": "Auburn Automobile",
+  "year": 1935,
+  "style": "pink",
+  "country": "United States"
  }
 ]
