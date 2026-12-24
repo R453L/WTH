@@ -897,5 +897,13 @@
   "year": 1931,
   "style": "sun",
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-24T04:36+00:00",
+  "topic": "Messerschmitt KR200",
+  "source": "Messerschmitt KR200",
+  "year": 1955,
+  "style": "ember",
+  "country": "West Germany"
  }
 ]
