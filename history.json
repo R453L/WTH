@@ -921,5 +921,13 @@
   "year": "1966",
   "style": "ice",
   "country": "Italy"
+ },
+ {
+  "ts": "2026-12-27T04:35+00:00",
+  "topic": "Lockheed Vega",
+  "source": "Lockheed Vega",
+  "year": 1927,
+  "style": "gold",
+  "country": "United States"
  }
 ]
