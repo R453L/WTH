@@ -929,5 +929,13 @@
   "year": 1927,
   "style": "gold",
   "country": "United States"
+ },
+ {
+  "ts": "2026-12-28T04:35+00:00",
+  "topic": "Suez Canal",
+  "source": "Suez Canal",
+  "year": 1869,
+  "style": "coral",
+  "country": "Egypt"
  }
 ]
