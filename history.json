@@ -953,5 +953,13 @@
   "year": 1919,
   "style": "ember",
   "country": "United Kingdom"
+ },
+ {
+  "ts": "2026-12-31T04:35+00:00",
+  "topic": "Traffic light history",
+  "source": "Traffic light",
+  "year": 1868,
+  "style": "classic",
+  "country": "United Kingdom"
  }
 ]
